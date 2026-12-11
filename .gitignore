@@ -11,6 +11,8 @@ build/
 .venv/
 venv/
 env/
+apk/
+output/
 .env
 *.so
 .mypy_cache/
